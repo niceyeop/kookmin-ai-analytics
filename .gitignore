@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# 환경 설정 (API 키 포함 - 절대 올리지 마세요)
+.env
+*.real
+
+# 데이터베이스
+*.db
+*.sqlite3
+
+# GCP 인증 키
+credentials/
+*.json
+!package.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/build/
+
+# Streamlit
+streamlit_app/.streamlit/
+
+# 기타
+*.log
+*.tmp
